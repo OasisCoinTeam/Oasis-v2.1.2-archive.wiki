@@ -1,2 +1,0 @@
-Masternodes Introduction
-=============================
